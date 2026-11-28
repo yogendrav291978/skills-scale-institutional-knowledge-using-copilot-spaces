@@ -1,16 +1,22 @@
-# Scale institutional knowledge using Copilot Spaces
+# OctoAcme Project Management Docs
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+This repository brings together OctoAcme's project management processes and role guidance. OctoAcme delivers work through a clear lifecycle, with shared ownership, iterative delivery, and regular communication.
 
-Hey yogendrav291978!
+## Project lifecycle
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+1. **Initiation:** Validate the need, align stakeholders, define success measures, and decide whether to proceed.
+2. **Planning:** Prioritize and estimate the backlog, establish milestones and the Definition of Done, and identify risks and dependencies.
+3. **Execution:** Deliver iteratively using the project board and pull request workflow. Test changes, hold demos, and review status, risks, and blockers regularly.
+4. **Release:** Confirm acceptance criteria, CI, and security checks; deploy and verify the release; and keep a rollback or mitigation plan ready.
+5. **Retrospective:** Capture lessons after sprints, releases, or incidents, then track a small number of actionable improvements.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+## Process documents
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/yogendrav291978/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+- [Project Management Overview](docs/octoacme-project-management-overview.md)
+- [Project Initiation](docs/octoacme-project-initiation.md)
+- [Project Planning](docs/octoacme-project-planning.md)
+- [Execution and Tracking](docs/octoacme-execution-and-tracking.md)
+- [Risks and Communication](docs/octoacme-risks-and-communication.md)
+- [Release and Deployment](docs/octoacme-release-and-deployment.md)
+- [Retrospective and Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
+- [Roles and Personas](docs/octoacme-roles-and-personas.md)
